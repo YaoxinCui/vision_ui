@@ -1,0 +1,83 @@
+
+/* 只需要重写你需要的即可 */
+// @forward 'element-plus/theme-chalk/src/common/var.scss' with (
+//   $colors: (
+//     'primary': (
+//       'base': green,
+//     ),
+//   ),
+// );
+$input_height: 50px;
+.el-row {
+  margin-bottom: 20px;
+}
+.el-input__inner {
+  line-height: normal;
+}
+
+/* el-card  */
+.sim-el-card {
+  background: #FFFFFF;
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+/* el-form  */
+.sim-sedc-ruleForm {
+  .el-form-item__label {
+    font-size: 15px;
+    font-weight: bold;
+  }
+  .el-input__wrapper{
+    height: $input_height;
+    border-radius: 10px;
+    box-shadow: 0 0 0 2px var(--el-input-border-color,var(--el-border-color)) inset;
+  }
+}
+.tab-content  .el-input-number{
+  width: 100%;
+}
+.el-select {
+  width: 100%;
+  .el-select__wrapper {
+     min-height: 24px;
+  }
+}
+
+/* el-button */
+.el-button--primary {
+  // background: linear-gradient(135deg, #ED3059 0%, #F03C3C 100%);
+}
+
+/* el-table */
+.el-table .saip-table-th {
+  color: var(--main-content-text-color);
+  background-color: var(--table-th-bg-color);
+  .el-table__cell:first-child{
+    border-radius: var(--el-border-radius-base) 0 0 var(--el-border-radius-base);
+  }
+  .el-table__cell:last-child{
+    border-radius: 0 var(--el-border-radius-base) var(--el-border-radius-base) 0;
+  }
+}
+.el-table .saip-table-th .el-table__cell {
+  background-color: var(--table-th-bg-color);
+}
+
+.el-table__inner-wrapper::before {
+  display: none;
+}
+
+.el-pagination {
+  margin-top: 20px;
+}
+
+/* el-dialog */
+.el-dialog__header {
+  .title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,86 @@
+@use 'sass:map';
+.xme-dialog-modal {
+  background-color: rgba(0,0,0, .3);
+}
+.vsp-dialog-wrap {
+  border-radius: 6px;
+  background-color: #000;
+  border: solid 1px #666;
+  &.vsp-dialog-wrap-simail {
+    min-width: 20rem;
+  }
+  .el-dialog__header {
+    margin-right: 0;
+    padding: 0;
+    border-radius: 6px 6px 0 0;
+  }
+  .el-form-item--large {
+    margin-bottom: 15px;
+  }
+  .dialog-btn-wrap {
+    justify-content: flex-end;
+    padding-top: 30px;
+  }
+  .el-dialog__headerbtn {
+    width: 18px;
+    height: 18px;
+    right: 8px;
+    top: 8px;
+    border-radius: 50%;
+    background-color: #fff;
+  }
+  .el-dialog__body {
+    padding: 0px 10px;
+  }
+  .step-body {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 300px;
+    max-height: 500px;
+    overflow-y: auto;
+    .title {
+        margin-bottom: 15px;
+        padding-bottom: 9px;
+        color: #FFF;
+        font-family: Alibaba PuHuiTi;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        border-bottom: solid 1px #ACACAC;
+    }
+    .el-input__wrapper{
+      padding-right: 10px;
+    }
+  }
+  .dialog-footer {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .dialog-btn-wrap {
+    justify-content: flex-end;
+    padding-top: 30px;
+  }
+  .dialog-footer button:first-child {
+    margin-right: 10px;
+  }
+  .vsp-row-wrap {
+    display: flex;
+    align-items: flex-end;
+    width: 100%;
+    margin-top: 10px;
+    &.align-right {
+        justify-content: end;
+    }
+    > *+* {
+      margin-left: 15px;
+    }
+  }
+}
+
+ul, li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
